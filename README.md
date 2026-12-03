@@ -1,5 +1,11 @@
 # Canteen LAN
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="canteen-lan — Order from your table over the room's own Wi-Fi — a LAN canteen board built with Forge." width="100%">
+</p>
+<!-- visual:end -->
+
 [![live](docs/assets/badge-live.svg)](https://drsamonline.github.io/canteen-lan/)
 [![tests](docs/assets/badge-tests.svg)](test-node.js)
 [![deps](docs/assets/badge-deps.svg)](docs/play/)
