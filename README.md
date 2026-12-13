@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="canteen-lan — Order from your table over the room's own Wi-Fi — a LAN canteen board built with Forge." width="100%">
+  <img src="assets/readme/card.svg" alt="canteen-lan: Order from your table over the room's own Wi-Fi - a LAN canteen board built with Forge." width="100%">
 </p>
 <!-- visual:end -->
 
