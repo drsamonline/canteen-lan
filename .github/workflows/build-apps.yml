@@ -56,7 +56,7 @@ jobs:
 
   app:
     needs: test
-    uses: drsamonline/app-builder/.github/workflows/build.yml@a1dfa124cbc55390598295a0c8be54dae33696c0   # was @main
+    uses: drsamonline/app-builder/.github/workflows/build.yml@145345ea50069e24ee5af25e34d523a8ea1c9062   # was @main
     with:
       app_name: canteen-lan
       app_src: docs/play
